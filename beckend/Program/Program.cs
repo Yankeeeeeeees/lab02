@@ -7,6 +7,7 @@ class Program
         Console.WriteLine("Enter your name:");
         string? name = Console.ReadLine();
         Console.WriteLine($"Hello, {name}");
-        gitConsole.WriteLine("How are you?");
+        Console.WriteLine("How are you?");
+        Console.WriteLine(1+1);
     }
 }
